@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pika
+opencv-python<5
+numpy
+requests
